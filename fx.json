@@ -1,12 +1,12 @@
 {
-  "rate": 1332.8,
-  "chg": -0.29,
-  "asOf": "2026-12-30",
+  "rate": 1334.8,
+  "chg": 0.15,
+  "asOf": "2026-12-31",
   "note": "USD/KRW 변동 참고 — 출발국 통화별 체감 환율·항공료·예약 추이를 함께 확인하세요.",
   "source": "BOK ECOS",
   "statCode": "731Y001",
   "itemCode": "0000001",
   "status": "ok",
-  "lastSuccessfulAt": "2026-12-31 02:36 KST",
-  "updatedAt": "2026-12-30T17:36:01.744Z"
+  "lastSuccessfulAt": "2027-01-01 01:36 KST",
+  "updatedAt": "2026-12-31T16:36:52.033Z"
 }
